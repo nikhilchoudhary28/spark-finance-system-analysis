@@ -1,0 +1,12 @@
+cat << 'EOF' > .gitignore
+.DS_Store
+*.csv
+finance_account_data/
+finance_customer_data/
+finance_loan_data/
+finance_transaction_data/
+.ipynb_checkpoints/
+metastore_db/
+derby.log
+*.lck
+EOFspark-warehouse/
